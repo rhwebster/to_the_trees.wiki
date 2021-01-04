@@ -17,7 +17,7 @@
 ## 5. Listings Search
 * Allows user to search by city
 * Allows user to search by available dates
-* Should embed GoogleMaps API to show locations on a map
+* Hopefully embed GoogleMaps API to show locations on a map
 
 ## 6. Listing Reviews
 * Users are able to leave reviews of listings they've stayed in
